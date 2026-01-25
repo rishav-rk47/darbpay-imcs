@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model MerchantClassificationCorrection {
+  id                       Int      @id @default(autoincrement())
+  merchantName             String
+  merchantNameNormalized   String  // Lowercase, trimmed for matching
+  originalMcc              Int?
+  correctedCategory        String
+  confidence               String   // 'high', 'medium', 'low'
+  reasoning                String?
+  usageCount               Int      @default(0) // Track how often this correction is used
+  createdAt                DateTime @default(now())
+  updatedAt                DateTime @updatedAt
+
+  @@unique([merchantNameNormalized])
+  @@index([originalMcc])
+}
+

@@ -1,0 +1,93 @@
+[
+    {
+      "merchantName": "SASCO Fuel Station - King Fahd Road",
+      "merchantNameNormalized": "sasco fuel station - king fahd road",
+      "originalMcc": 5411,
+      "correctedCategory": "service_stations",
+      "confidence": "high",
+      "reasoning": "SASCO is a major Saudi fuel retailer, incorrectly classified as grocery store",
+      "usageCount": 45
+    },
+    {
+      "merchantName": "Naft Station - Olaya",
+      "merchantNameNormalized": "naft station - olaya",
+      "originalMcc": 5499,
+      "correctedCategory": "service_stations",
+      "confidence": "high",
+      "reasoning": "Naft is a well-known fuel station chain in Saudi Arabia",
+      "usageCount": 32
+    },
+    {
+      "merchantName": "Petromin Express - Airport Road",
+      "merchantNameNormalized": "petromin express - airport road",
+      "originalMcc": 5331,
+      "correctedCategory": "service_stations",
+      "confidence": "high",
+      "reasoning": "Petromin is a major fuel retailer, misclassified as variety store",
+      "usageCount": 28
+    },
+    {
+      "merchantName": "محطة وقود الرياض",
+      "merchantNameNormalized": "محطة وقود الرياض",
+      "originalMcc": 5411,
+      "correctedCategory": "service_stations",
+      "confidence": "high",
+      "reasoning": "Arabic name for fuel station in Riyadh, incorrectly classified",
+      "usageCount": 19
+    },
+    {
+      "merchantName": "Highway Convenience Store - Dammam",
+      "merchantNameNormalized": "highway convenience store - dammam",
+      "originalMcc": 5499,
+      "correctedCategory": "service_stations",
+      "confidence": "medium",
+      "reasoning": "Highway location with fuel-like transaction amounts suggests fuel station",
+      "usageCount": 12
+    },
+    {
+      "merchantName": "Panda Hypermarket - Jeddah",
+      "merchantNameNormalized": "panda hypermarket - jeddah",
+      "originalMcc": 5331,
+      "correctedCategory": "grocery_stores_supermarkets",
+      "confidence": "high",
+      "reasoning": "Panda is a major Saudi grocery chain, misclassified as variety store",
+      "usageCount": 67
+    },
+    {
+      "merchantName": "Al-Othaim Market - Khobar",
+      "merchantNameNormalized": "al-othaim market - khobar",
+      "originalMcc": 5499,
+      "correctedCategory": "grocery_stores_supermarkets",
+      "confidence": "high",
+      "reasoning": "Al-Othaim is a well-known Saudi supermarket chain",
+      "usageCount": 41
+    },
+    {
+      "merchantName": "Tamimi Markets - Riyadh",
+      "merchantNameNormalized": "tamimi markets - riyadh",
+      "originalMcc": 5331,
+      "correctedCategory": "grocery_stores_supermarkets",
+      "confidence": "high",
+      "reasoning": "Tamimi is a major grocery retailer in Saudi Arabia",
+      "usageCount": 38
+    },
+    {
+      "merchantName": "بنزين الرياض",
+      "merchantNameNormalized": "بنزين الرياض",
+      "originalMcc": 5411,
+      "correctedCategory": "service_stations",
+      "confidence": "high",
+      "reasoning": "Arabic word 'بنزين' means gasoline/fuel, incorrectly classified as grocery",
+      "usageCount": 15
+    },
+    {
+      "merchantName": "Quick Stop - Highway 40",
+      "merchantNameNormalized": "quick stop - highway 40",
+      "originalMcc": 5499,
+      "correctedCategory": "service_stations",
+      "confidence": "medium",
+      "reasoning": "Highway location with typical fuel transaction amounts",
+      "usageCount": 8
+    }
+  ]
+  
