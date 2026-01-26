@@ -28,7 +28,11 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "**/*.mts",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "app/generated/**/*.ts",
+    "app/generated/**/*.d.ts"
   ],
   "exclude": ["node_modules"]
 }

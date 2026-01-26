@@ -18,6 +18,14 @@ An intelligent merchant classification service that improves upon static Merchan
 2. **Install dependencies**:
    ```bash
    npm install
+   npm install prisma @prisma/client
+   npm install prisma --save-dev
+   npx prisma
+   npx prisma generate
+   npm install pg @prisma/adapter-pg
+   npm install --save-dev @types/pg 
+   npm run build   
+   npm start    
    ```
 
 That's it! The project uses **in-memory storage** with pre-loaded dummy data, so no database setup is required. The service automatically loads merchant corrections from `lib/data/dummy-corrections.json` on startup.
